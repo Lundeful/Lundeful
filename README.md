@@ -1,5 +1,3 @@
-### Hi there 👋
+### Hey 👋
 
-I'm a software engineer and consultant in Oslo, Norway 🇳🇴
-
-The repos here are just personal projects I do for fun
+I'm a software developer in Oslo, Norway. The repos here are just personal projects I do for fun outside of work.
